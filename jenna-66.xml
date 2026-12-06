@@ -40,5 +40,8 @@
 <!-- microG -->
   <project path="vendor/microg" name="vendor_microg" remote="myGithub"/>
 
+<!-- Touchservice -->
+  <project path="packages/apps/TouchServices" name="AOSP-for-vili/packages_apps_TouchServices" revision="lineage-24.0"/>
+
 </manifest>
 
