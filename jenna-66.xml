@@ -5,9 +5,6 @@
            fetch="https://github.com/Jenna-66"
            revision="17.0"/>
 
-  <remote  name="gitlab"
-           fetch="https://gitlab.com"/>
-
 <!-- Xiaomi 11T Pro (vili) -->
 <!-- Xiaomi SM8350 Common Repo -->
   <project path="device/xiaomi/sm8350-common" name="device_xiaomi_sm8350-common" remote="myGithub" revision="wiribio"/>
@@ -37,8 +34,11 @@
   <project path="hardware/dolby" name="crdroidandroid/android_hardware_dolby" revision="sony-A17" remote="github"/>
   <project path="packages/apps/LunarisDolby" name="crdroidandroid/android_packages_apps_LunarisDolby" revision="17.0" remote="github"/>
 
-<!-- mmicroG -->
+<!-- microG -->
   <project path="vendor/microg" name="vendor_microg" remote="myGithub"/>
+
+<!-- Touchservice -->
+  <project path="packages/apps/TouchServices" name="AOSP-for-vili/packages_apps_TouchServices" revision="lineage-24.0" remote="github"/>
 
 </manifest>
 
